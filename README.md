@@ -2,6 +2,20 @@
 
 Gatherly is a MERN stack event booking platform that allows users to discover events, book tickets, manage their bookings, and access secure QR-based tickets. Administrators can manage events, monitor bookings, confirm payments, and validate tickets through a QR check-in system.
 
+## Application Screenshots
+
+### Home Page
+![Gatherly Home Page](screenshots/home.png)
+
+### Customer Dashboard
+![Gatherly Customer Dashboard](screenshots/customer-dashboard.png)
+
+### Admin Dashboard
+![Gatherly Admin Dashboard](screenshots/admin-dashboard.png)
+
+### QR Ticket Scanner
+![Gatherly QR Scanner](screenshots/qr-scanner.png)
+
 ## Features
 
 ### Customer Features
